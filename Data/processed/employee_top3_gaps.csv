@@ -1,0 +1,594 @@
+employee_id,top3_skill_gaps
+12,Speaking | Active Learning | Mathematics
+13,Writing | Learning Strategies
+20,Monitoring | Learning Strategies
+23,Active Listening | Speaking
+26,Monitoring | Reading Comprehension | Writing
+27,Active Learning | Monitoring
+28,Writing | Learning Strategies
+32,Reading Comprehension | Speaking
+36,Critical Thinking | Active Listening
+38,Critical Thinking | Writing | Learning Strategies
+40,Speaking | Active Listening
+42,Active Listening | Active Learning | Monitoring
+47,Speaking | Active Learning | Monitoring
+49,Active Listening | Critical Thinking | Monitoring
+58,Monitoring | Learning Strategies
+70,Critical Thinking | Reading Comprehension | Learning Strategies
+73,Critical Thinking | Monitoring | Active Learning
+77,Reading Comprehension | Writing
+78,Speaking | Active Listening | Learning Strategies
+80,Reading Comprehension | Monitoring | Writing
+83,Monitoring | Learning Strategies
+84,Active Listening | Speaking | Monitoring
+85,Speaking | Reading Comprehension | Active Learning
+98,Active Learning | Mathematics
+101,Science | Critical Thinking | Writing
+102,Science | Speaking | Mathematics
+103,Speaking | Active Listening | Writing
+110,Monitoring | Reading Comprehension | Writing
+112,Critical Thinking | Active Learning | Writing
+113,Active Listening | Speaking | Writing
+117,Reading Comprehension | Active Learning
+119,Speaking | Monitoring
+124,Reading Comprehension | Monitoring
+126,Science | Critical Thinking | Mathematics
+133,Speaking | Active Listening
+139,Reading Comprehension | Writing | Active Learning
+140,Active Learning | Writing
+141,Writing | Speaking | Learning Strategies
+145,Speaking | Writing
+148,Reading Comprehension | Monitoring | Writing
+153,Monitoring | Learning Strategies
+158,Active Listening | Monitoring
+162,Reading Comprehension | Mathematics
+165,Writing | Monitoring
+167,Speaking | Active Learning | Monitoring
+170,Monitoring | Writing
+177,Active Listening | Writing | Active Learning
+178,Critical Thinking | Reading Comprehension | Mathematics
+179,Critical Thinking | Active Learning | Writing
+184,Writing | Monitoring
+199,Reading Comprehension | Learning Strategies
+205,Reading Comprehension | Writing | Active Learning
+208,Critical Thinking | Writing | Mathematics
+211,Active Learning | Writing | Mathematics
+216,Critical Thinking | Reading Comprehension
+223,Active Listening | Active Learning | Learning Strategies
+226,Active Listening | Active Learning | Learning Strategies
+235,Active Listening | Reading Comprehension | Monitoring
+248,Critical Thinking | Writing | Active Learning
+250,Reading Comprehension | Active Listening | Writing
+253,Speaking | Critical Thinking
+254,Critical Thinking | Writing
+256,Critical Thinking | Reading Comprehension | Writing
+258,Reading Comprehension | Active Learning
+259,Speaking | Writing
+261,Speaking | Critical Thinking | Active Learning
+264,Writing | Learning Strategies
+270,Reading Comprehension | Active Learning | Writing
+271,Monitoring | Active Listening | Mathematics
+273,Reading Comprehension | Active Listening | Active Learning
+274,Reading Comprehension | Learning Strategies | Active Learning
+275,Writing | Mathematics
+282,Speaking | Reading Comprehension | Active Learning
+287,Critical Thinking | Monitoring
+288,Active Listening | Learning Strategies
+292,Reading Comprehension | Active Listening | Writing
+296,Reading Comprehension | Speaking
+298,Critical Thinking | Writing | Learning Strategies
+306,Reading Comprehension | Active Listening | Active Learning
+308,Active Listening | Writing | Mathematics
+311,Active Listening | Critical Thinking
+319,Reading Comprehension | Writing
+321,Speaking | Writing | Critical Thinking
+323,Active Listening | Speaking
+327,Speaking | Writing
+329,Monitoring | Critical Thinking
+330,Reading Comprehension | Writing | Monitoring
+336,Speaking | Active Learning
+337,Writing | Speaking | Learning Strategies
+339,Speaking | Writing
+341,Speaking | Monitoring | Mathematics
+342,Critical Thinking | Monitoring | Active Learning
+343,Writing | Monitoring
+350,Critical Thinking | Reading Comprehension | Mathematics
+352,Active Listening | Monitoring | Mathematics
+363,Speaking | Active Learning
+367,Writing | Learning Strategies
+369,Active Listening | Writing | Monitoring
+372,Speaking | Active Learning
+374,Reading Comprehension | Learning Strategies
+376,Speaking | Learning Strategies
+380,Science | Active Listening | Mathematics
+381,Monitoring | Active Learning
+384,Speaking | Monitoring | Writing
+385,Science | Reading Comprehension | Mathematics
+386,Science | Speaking | Active Learning
+390,Speaking | Active Listening | Monitoring
+393,Speaking | Writing | Active Learning
+396,Writing | Speaking | Mathematics
+399,Active Listening | Reading Comprehension | Active Learning
+408,Reading Comprehension | Active Learning | Mathematics
+410,Critical Thinking | Writing
+411,Critical Thinking | Reading Comprehension | Monitoring
+412,Critical Thinking | Reading Comprehension | Learning Strategies
+417,Critical Thinking | Active Learning
+421,Reading Comprehension | Writing | Mathematics
+422,Critical Thinking | Monitoring
+424,Active Listening | Learning Strategies | Monitoring
+428,Monitoring | Writing
+429,Critical Thinking | Active Learning
+431,Critical Thinking | Monitoring | Learning Strategies
+442,Critical Thinking | Active Learning | Writing
+444,Active Listening | Active Learning
+447,Science | Reading Comprehension | Learning Strategies
+451,Speaking | Critical Thinking | Active Listening
+460,Speaking | Learning Strategies | Mathematics
+461,Critical Thinking | Writing | Learning Strategies
+462,Monitoring | Writing
+464,Monitoring | Mathematics
+466,Critical Thinking | Reading Comprehension | Mathematics
+467,Active Listening | Reading Comprehension | Active Learning
+468,Critical Thinking | Monitoring | Learning Strategies
+470,Speaking | Reading Comprehension | Active Listening
+473,Active Listening | Monitoring | Active Learning
+477,Critical Thinking | Active Listening | Monitoring
+478,Writing | Active Learning | Monitoring
+482,Active Listening | Active Learning
+484,Active Listening | Speaking | Critical Thinking
+485,Active Listening | Active Learning | Monitoring
+487,Speaking | Monitoring | Reading Comprehension
+491,Speaking | Active Learning | Learning Strategies
+494,Active Listening | Reading Comprehension | Writing
+496,Active Listening | Writing | Monitoring
+499,Critical Thinking | Reading Comprehension | Monitoring
+505,Speaking | Monitoring | Active Learning
+508,Reading Comprehension | Writing | Monitoring
+518,Speaking | Active Learning | Mathematics
+520,Science | Monitoring
+522,Writing | Speaking | Active Learning
+524,Speaking | Monitoring | Reading Comprehension
+526,Critical Thinking | Active Learning
+531,Reading Comprehension | Writing
+543,Speaking | Active Listening | Active Learning
+546,Reading Comprehension | Critical Thinking | Learning Strategies
+548,Critical Thinking | Learning Strategies | Active Learning
+549,Active Listening | Speaking
+550,Speaking | Active Listening
+551,Critical Thinking | Monitoring
+554,Critical Thinking | Writing | Active Learning
+555,Active Listening | Writing | Active Learning
+558,Reading Comprehension | Active Listening
+564,Reading Comprehension | Critical Thinking
+566,Writing | Learning Strategies | Monitoring
+568,Active Listening | Speaking | Critical Thinking
+569,Speaking | Writing
+574,Critical Thinking | Reading Comprehension | Active Learning
+575,Science | Reading Comprehension | Monitoring
+581,Monitoring | Learning Strategies | Mathematics
+582,Monitoring | Writing | Learning Strategies
+585,Speaking | Critical Thinking | Writing
+586,Monitoring | Active Learning
+587,Critical Thinking | Active Listening | Active Learning
+590,Speaking | Writing | Monitoring
+597,Critical Thinking | Learning Strategies
+601,Critical Thinking | Monitoring
+605,Critical Thinking | Reading Comprehension
+608,Reading Comprehension | Monitoring
+611,Monitoring | Reading Comprehension | Mathematics
+612,Writing | Learning Strategies
+613,Active Listening | Writing | Learning Strategies
+614,Speaking | Writing | Monitoring
+616,Reading Comprehension | Monitoring
+623,Speaking | Critical Thinking | Active Listening
+624,Speaking | Reading Comprehension | Monitoring
+625,Critical Thinking | Learning Strategies
+632,Writing | Active Learning | Monitoring
+634,Critical Thinking | Monitoring | Active Learning
+635,Learning Strategies | Writing
+638,Science | Reading Comprehension
+644,Critical Thinking | Learning Strategies
+645,Active Listening | Speaking | Reading Comprehension
+648,Active Listening | Critical Thinking
+659,Monitoring | Learning Strategies
+661,Writing | Learning Strategies | Mathematics
+664,Monitoring | Active Learning
+665,Active Listening | Critical Thinking | Active Learning
+666,Critical Thinking | Writing
+667,Active Listening | Reading Comprehension | Monitoring
+669,Active Listening | Writing | Active Learning
+671,Speaking | Monitoring | Critical Thinking
+689,Active Listening | Mathematics
+692,Reading Comprehension | Monitoring
+698,Reading Comprehension | Monitoring
+699,Active Listening | Learning Strategies | Mathematics
+717,Speaking | Active Learning
+721,Critical Thinking | Learning Strategies
+724,Speaking | Reading Comprehension
+725,Speaking | Critical Thinking | Active Listening
+727,Science | Writing | Learning Strategies
+730,Reading Comprehension | Active Listening | Monitoring
+731,Active Learning | Writing
+733,Learning Strategies | Writing | Mathematics
+734,Active Learning | Writing
+738,Speaking | Monitoring
+742,Active Listening | Monitoring | Learning Strategies
+743,Monitoring | Writing | Mathematics
+749,Active Listening | Speaking | Critical Thinking
+757,Speaking | Active Listening | Active Learning
+760,Reading Comprehension | Critical Thinking
+762,Speaking | Learning Strategies
+764,Reading Comprehension | Learning Strategies
+766,Active Listening | Writing | Monitoring
+771,Reading Comprehension | Active Listening | Learning Strategies
+775,Critical Thinking | Monitoring | Active Learning
+776,Critical Thinking | Learning Strategies
+783,Active Listening | Writing
+787,Speaking | Writing | Learning Strategies
+793,Active Listening | Writing
+799,Monitoring | Active Listening | Mathematics
+803,Active Learning | Writing
+805,Active Listening | Writing
+807,Critical Thinking | Reading Comprehension | Active Learning
+809,Reading Comprehension | Speaking
+815,Critical Thinking | Speaking | Mathematics
+817,Active Listening | Active Learning
+820,Active Learning | Learning Strategies
+823,Monitoring | Learning Strategies | Mathematics
+825,Active Listening | Active Learning
+827,Critical Thinking | Writing | Mathematics
+829,Reading Comprehension | Active Listening | Learning Strategies
+830,Critical Thinking | Mathematics
+833,Active Listening | Learning Strategies | Writing
+836,Critical Thinking | Writing | Mathematics
+837,Reading Comprehension | Active Listening | Writing
+843,Active Listening | Writing | Speaking
+844,Active Listening | Critical Thinking | Speaking
+845,Speaking | Critical Thinking | Mathematics
+847,Active Listening | Critical Thinking | Active Learning
+851,Active Listening | Monitoring
+852,Speaking | Writing | Monitoring
+867,Monitoring | Mathematics
+869,Writing | Active Learning | Learning Strategies
+872,Monitoring | Active Listening | Active Learning
+878,Active Listening | Active Learning | Learning Strategies
+880,Active Listening | Active Learning
+893,Active Listening | Speaking | Monitoring
+896,Active Listening | Writing | Active Learning
+899,Monitoring | Mathematics
+900,Speaking | Reading Comprehension | Writing
+901,Science | Reading Comprehension
+902,Speaking | Critical Thinking | Learning Strategies
+905,Speaking | Critical Thinking
+909,Writing | Learning Strategies | Monitoring
+910,Active Listening | Critical Thinking | Active Learning
+920,Monitoring | Learning Strategies | Active Learning
+922,Speaking | Writing | Active Learning
+924,Speaking | Active Learning
+925,Critical Thinking | Writing
+926,Reading Comprehension | Learning Strategies | Writing | Mathematics
+940,Critical Thinking | Active Listening | Writing
+941,Speaking | Writing
+942,Critical Thinking | Writing | Monitoring
+950,Active Learning | Mathematics
+952,Reading Comprehension | Active Learning | Monitoring
+959,Speaking | Critical Thinking | Reading Comprehension
+961,Writing | Monitoring
+966,Critical Thinking | Active Listening
+969,Speaking | Reading Comprehension | Active Learning
+974,Speaking | Reading Comprehension | Monitoring
+976,Monitoring | Active Learning | Learning Strategies
+981,Active Listening | Monitoring
+987,Monitoring | Mathematics
+992,Active Listening | Learning Strategies
+997,Reading Comprehension | Active Listening | Critical Thinking
+998,Reading Comprehension | Active Learning
+999,Critical Thinking | Speaking
+1005,Active Learning | Writing
+1007,Speaking | Critical Thinking | Active Learning
+1009,Speaking | Critical Thinking | Active Learning
+1011,Speaking | Active Learning | Writing | Mathematics
+1013,Critical Thinking | Mathematics
+1014,Critical Thinking | Writing
+1015,Speaking | Active Learning | Mathematics
+1018,Reading Comprehension | Active Listening | Learning Strategies
+1022,Speaking | Active Listening | Monitoring
+1024,Active Listening | Writing
+1025,Active Listening | Learning Strategies | Writing | Mathematics
+1026,Speaking | Critical Thinking | Learning Strategies
+1027,Learning Strategies | Active Learning | Mathematics
+1029,Speaking | Critical Thinking | Active Learning
+1032,Critical Thinking | Reading Comprehension | Writing
+1033,Critical Thinking | Reading Comprehension | Monitoring
+1034,Monitoring | Learning Strategies
+1035,Reading Comprehension | Monitoring | Learning Strategies
+1038,Monitoring | Active Learning
+1043,Speaking | Mathematics
+1044,Speaking | Writing | Active Learning
+1045,Reading Comprehension | Active Listening | Critical Thinking
+1048,Active Learning | Writing | Learning Strategies
+1049,Reading Comprehension | Monitoring
+1055,Writing | Monitoring
+1056,Active Listening | Reading Comprehension | Writing
+1061,Critical Thinking | Speaking | Active Learning
+1062,Critical Thinking | Reading Comprehension | Learning Strategies
+1069,Reading Comprehension | Active Listening | Critical Thinking
+1073,Reading Comprehension | Active Listening
+1074,Reading Comprehension | Speaking | Learning Strategies
+1077,Active Listening | Critical Thinking | Reading Comprehension
+1082,Reading Comprehension | Monitoring | Active Learning
+1084,Monitoring | Learning Strategies | Mathematics
+1088,Monitoring | Active Learning
+1092,Critical Thinking | Reading Comprehension
+1096,Critical Thinking | Reading Comprehension | Active Learning
+1098,Critical Thinking | Learning Strategies
+1099,Reading Comprehension | Writing | Monitoring
+1103,Writing | Active Learning | Learning Strategies
+1109,Critical Thinking | Writing
+1116,Reading Comprehension | Active Listening
+1118,Speaking | Monitoring
+1121,Active Learning | Writing | Mathematics
+1124,Speaking | Monitoring | Writing
+1126,Critical Thinking | Active Listening | Mathematics
+1127,Critical Thinking | Learning Strategies
+1128,Active Listening | Monitoring
+1133,Monitoring | Active Learning
+1135,Active Listening | Critical Thinking | Reading Comprehension
+1140,Speaking | Critical Thinking | Reading Comprehension
+1150,Critical Thinking | Learning Strategies | Active Learning
+1152,Active Listening | Learning Strategies
+1161,Reading Comprehension | Active Listening | Monitoring
+1164,Speaking | Writing
+1166,Reading Comprehension | Speaking
+1182,Reading Comprehension | Active Learning | Mathematics
+1184,Writing | Learning Strategies
+1190,Reading Comprehension | Active Learning | Monitoring
+1191,Active Listening | Critical Thinking
+1196,Monitoring | Reading Comprehension
+1201,Active Listening | Critical Thinking | Learning Strategies
+1204,Speaking | Writing
+1207,Speaking | Critical Thinking | Learning Strategies
+1215,Speaking | Critical Thinking | Writing
+1217,Science | Active Listening | Writing | Speaking
+1226,Active Listening | Speaking | Monitoring
+1228,Active Listening | Active Learning
+1231,Critical Thinking | Learning Strategies
+1237,Speaking | Learning Strategies | Active Learning
+1242,Critical Thinking | Writing | Active Learning
+1245,Speaking | Critical Thinking | Mathematics
+1250,Reading Comprehension | Active Learning | Mathematics
+1251,Speaking | Reading Comprehension | Active Listening
+1252,Active Listening | Writing
+1255,Active Listening | Critical Thinking | Speaking
+1256,Speaking | Critical Thinking | Active Learning
+1260,Active Listening | Monitoring | Active Learning
+1263,Science | Critical Thinking | Monitoring
+1264,Active Listening | Monitoring | Writing
+1267,Reading Comprehension | Active Listening
+1273,Critical Thinking | Reading Comprehension | Active Learning
+1277,Reading Comprehension | Active Learning
+1278,Critical Thinking | Active Listening
+1280,Speaking | Monitoring
+1282,Active Learning | Learning Strategies
+1283,Active Learning | Writing
+1288,Reading Comprehension | Active Listening
+1289,Learning Strategies | Monitoring
+1294,Speaking | Monitoring
+1295,Speaking | Learning Strategies
+1298,Speaking | Critical Thinking | Monitoring
+1306,Monitoring | Critical Thinking | Writing
+1307,Critical Thinking | Learning Strategies
+1312,Writing | Active Learning
+1314,Critical Thinking | Learning Strategies | Monitoring
+1317,Active Listening | Learning Strategies | Mathematics
+1321,Reading Comprehension | Speaking
+1322,Speaking | Monitoring | Active Listening
+1331,Speaking | Critical Thinking | Monitoring
+1334,Active Listening | Critical Thinking
+1336,Reading Comprehension | Monitoring
+1338,Active Listening | Monitoring
+1344,Writing | Learning Strategies
+1352,Reading Comprehension | Speaking
+1360,Learning Strategies | Mathematics
+1363,Learning Strategies | Writing
+1364,Speaking | Writing | Active Learning
+1367,Speaking | Active Learning | Writing
+1373,Critical Thinking | Learning Strategies
+1375,Reading Comprehension | Monitoring | Learning Strategies
+1379,Speaking | Reading Comprehension | Active Learning
+1383,Reading Comprehension | Active Listening
+1389,Active Listening | Learning Strategies
+1397,Speaking | Active Listening | Monitoring
+1401,Active Listening | Learning Strategies | Active Learning
+1408,Active Listening | Speaking
+1412,Speaking | Critical Thinking | Writing | Mathematics
+1419,Active Listening | Active Learning
+1421,Critical Thinking | Monitoring | Active Learning
+1422,Critical Thinking | Monitoring
+1423,Active Listening | Monitoring | Mathematics
+1424,Critical Thinking | Writing | Active Learning
+1427,Writing | Active Learning
+1430,Critical Thinking | Active Learning | Learning Strategies
+1439,Critical Thinking | Reading Comprehension | Writing
+1443,Active Listening | Monitoring
+1459,Reading Comprehension | Active Listening
+1460,Active Listening | Monitoring
+1461,Reading Comprehension | Active Listening | Critical Thinking
+1465,Learning Strategies | Active Learning | Writing
+1467,Speaking | Critical Thinking | Learning Strategies
+1468,Science | Monitoring | Learning Strategies
+1472,Speaking | Learning Strategies | Mathematics
+1473,Critical Thinking | Monitoring
+1484,Active Listening | Active Learning
+1485,Science | Writing
+1486,Speaking | Critical Thinking | Writing
+1492,Active Listening | Reading Comprehension | Monitoring
+1495,Speaking | Writing | Active Learning
+1496,Speaking | Critical Thinking | Monitoring
+1499,Active Learning | Learning Strategies | Monitoring
+1501,Critical Thinking | Active Listening
+1514,Monitoring | Writing | Mathematics
+1515,Critical Thinking | Writing
+1516,Active Listening | Critical Thinking | Writing
+1520,Reading Comprehension | Critical Thinking
+1523,Critical Thinking | Speaking
+1525,Critical Thinking | Monitoring | Reading Comprehension
+1527,Reading Comprehension | Speaking
+1529,Speaking | Active Learning
+1539,Science | Learning Strategies
+1541,Active Listening | Monitoring
+1544,Reading Comprehension | Active Listening | Writing
+1545,Monitoring | Learning Strategies | Active Learning
+1547,Critical Thinking | Active Listening
+1550,Active Listening | Critical Thinking
+1552,Speaking | Reading Comprehension | Monitoring
+1553,Speaking | Critical Thinking
+1554,Reading Comprehension | Monitoring
+1556,Active Listening | Writing
+1563,Reading Comprehension | Active Listening
+1572,Active Listening | Mathematics
+1573,Active Learning | Writing | Mathematics
+1578,Speaking | Active Learning
+1587,Reading Comprehension | Learning Strategies
+1590,Speaking | Monitoring | Active Learning
+1591,Speaking | Active Learning | Writing
+1595,Reading Comprehension | Active Listening | Monitoring
+1597,Speaking | Monitoring
+1602,Speaking | Learning Strategies
+1606,Critical Thinking | Writing
+1608,Monitoring | Mathematics
+1614,Active Listening | Active Learning | Writing
+1615,Critical Thinking | Learning Strategies
+1618,Speaking | Mathematics
+1622,Reading Comprehension | Learning Strategies | Active Learning
+1624,Active Listening | Speaking | Active Learning
+1625,Writing | Learning Strategies
+1628,Speaking | Reading Comprehension
+1630,Critical Thinking | Writing
+1631,Speaking | Critical Thinking | Writing
+1633,Monitoring | Active Listening | Mathematics
+1635,Speaking | Active Listening | Mathematics
+1638,Reading Comprehension | Active Listening | Writing
+1641,Critical Thinking | Reading Comprehension | Mathematics
+1642,Reading Comprehension | Writing
+1644,Speaking | Writing
+1651,Monitoring | Learning Strategies
+1653,Critical Thinking | Learning Strategies | Active Learning
+1654,Speaking | Critical Thinking | Monitoring
+1655,Reading Comprehension | Active Listening | Writing
+1656,Active Listening | Active Learning
+1657,Writing | Active Learning | Monitoring
+1661,Monitoring | Active Learning
+1662,Monitoring | Active Listening | Writing
+1664,Reading Comprehension | Active Learning | Learning Strategies
+1665,Speaking | Writing
+1666,Reading Comprehension | Active Learning | Learning Strategies
+1676,Active Learning | Writing
+1677,Active Listening | Speaking
+1680,Critical Thinking | Reading Comprehension | Monitoring
+1682,Writing | Monitoring
+1683,Speaking | Critical Thinking | Monitoring
+1689,Critical Thinking | Reading Comprehension
+1691,Active Listening | Reading Comprehension
+1697,Speaking | Monitoring | Active Learning
+1702,Critical Thinking | Active Learning | Monitoring
+1703,Critical Thinking | Reading Comprehension
+1710,Speaking | Monitoring
+1712,Speaking | Active Listening
+1714,Reading Comprehension | Active Learning | Learning Strategies | Monitoring
+1719,Science | Writing | Active Learning
+1722,Reading Comprehension | Writing | Active Learning
+1724,Reading Comprehension | Learning Strategies | Active Learning
+1727,Writing | Monitoring
+1728,Monitoring | Mathematics
+1736,Monitoring | Reading Comprehension | Learning Strategies
+1740,Writing | Learning Strategies
+1744,Writing | Critical Thinking | Monitoring
+1746,Critical Thinking | Learning Strategies | Monitoring
+1747,Reading Comprehension | Active Listening | Critical Thinking
+1752,Critical Thinking | Reading Comprehension | Writing
+1753,Speaking | Active Listening | Learning Strategies
+1763,Speaking | Learning Strategies
+1766,Speaking | Reading Comprehension | Monitoring
+1770,Active Listening | Critical Thinking | Monitoring
+1775,Critical Thinking | Active Listening | Writing
+1778,Writing | Active Learning
+1780,Active Listening | Reading Comprehension | Active Learning
+1786,Reading Comprehension | Monitoring | Writing
+1789,Reading Comprehension | Critical Thinking | Mathematics
+1790,Active Listening | Writing
+1794,Active Listening | Critical Thinking | Active Learning
+1800,Monitoring | Writing | Speaking
+1803,Speaking | Reading Comprehension | Active Learning
+1804,Speaking | Learning Strategies | Mathematics
+1805,Speaking | Learning Strategies
+1809,Monitoring | Writing
+1814,Critical Thinking | Active Listening | Monitoring
+1816,Speaking | Reading Comprehension | Mathematics
+1818,Speaking | Writing | Critical Thinking
+1821,Active Listening | Writing | Monitoring
+1822,Critical Thinking | Monitoring | Learning Strategies
+1824,Active Listening | Critical Thinking
+1827,Speaking | Active Listening
+1829,Active Learning | Learning Strategies
+1835,Critical Thinking | Monitoring
+1837,Science | Writing | Mathematics
+1842,Writing | Critical Thinking
+1844,Speaking | Critical Thinking | Monitoring
+1857,Learning Strategies | Writing | Mathematics
+1858,Speaking | Reading Comprehension | Writing
+1859,Active Listening | Writing | Monitoring
+1864,Speaking | Critical Thinking | Reading Comprehension
+1865,Active Listening | Writing | Critical Thinking
+1866,Speaking | Learning Strategies
+1867,Reading Comprehension | Mathematics
+1875,Active Listening | Writing | Monitoring
+1876,Active Listening | Speaking | Monitoring
+1886,Monitoring | Learning Strategies | Active Learning
+1888,Reading Comprehension | Active Listening | Writing
+1890,Speaking | Learning Strategies | Monitoring
+1892,Speaking | Monitoring
+1900,Monitoring | Writing
+1903,Critical Thinking | Active Learning | Learning Strategies
+1911,Science | Writing
+1922,Writing | Monitoring
+1928,Active Listening | Writing | Active Learning
+1936,Reading Comprehension | Active Learning | Writing
+1938,Monitoring | Critical Thinking | Learning Strategies
+1941,Reading Comprehension | Active Listening | Writing | Speaking
+1944,Speaking | Active Learning | Learning Strategies
+1954,Speaking | Critical Thinking | Learning Strategies
+1955,Writing | Active Learning
+1961,Speaking | Active Learning | Monitoring
+1966,Monitoring | Learning Strategies | Active Learning
+1970,Monitoring | Active Learning | Learning Strategies
+1971,Critical Thinking | Learning Strategies
+1972,Critical Thinking | Monitoring
+1973,Active Learning | Learning Strategies
+1979,Science | Active Listening | Speaking
+1980,Speaking | Writing | Mathematics
+1981,Active Listening | Monitoring | Learning Strategies
+1987,Reading Comprehension | Learning Strategies | Monitoring
+1993,Monitoring | Active Learning
+1996,Critical Thinking | Reading Comprehension | Active Learning
+1997,Monitoring | Reading Comprehension
+2000,Active Listening | Monitoring | Speaking
+2009,Speaking | Writing | Monitoring
+2013,Active Listening | Critical Thinking
+2015,Critical Thinking | Active Learning
+2017,Reading Comprehension | Active Learning
+2019,Critical Thinking | Reading Comprehension
+2021,Active Listening | Critical Thinking | Reading Comprehension
+2022,Reading Comprehension | Speaking | Learning Strategies
+2023,Speaking | Writing | Active Learning
+2025,Active Listening | Learning Strategies | Mathematics
+2026,Writing | Active Learning
+2031,Monitoring | Critical Thinking
+2034,Active Listening | Writing
+2040,Active Learning | Monitoring
+2049,Writing | Monitoring
+2057,Speaking | Active Learning | Mathematics
+2060,Active Listening | Active Learning
+2062,Reading Comprehension | Writing | Monitoring
+2064,Learning Strategies | Writing | Mathematics

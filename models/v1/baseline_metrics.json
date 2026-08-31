@@ -1,0 +1,7 @@
+{
+  "algorithm": "LogisticRegression",
+  "precision": 0.3617,
+  "recall": 0.7234,
+  "f1": 0.4823,
+  "roc_auc": 0.8033
+}

@@ -1,0 +1,6 @@
+{
+  "winner": "LogisticRegression",
+  "recall": 0.7234,
+  "f1": 0.4823,
+  "roc_auc": 0.8033
+}

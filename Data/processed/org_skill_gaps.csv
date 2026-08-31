@@ -1,0 +1,11 @@
+gap_skill,employees_missing,avg_importance,roles_affected,severity
+Monitoring,202,3.75,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director, Sales Representative",HIGH
+Writing,201,3.6,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director, Sales Representative",HIGH
+Critical Thinking,185,3.92,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director, Sales Representative",HIGH
+Active Listening,180,3.98,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director, Sales Representative",HIGH
+Speaking,180,4.02,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director, Sales Representative",HIGH
+Active Learning,178,3.54,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director, Sales Representative",HIGH
+Reading Comprehension,168,3.85,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director, Sales Representative",HIGH
+Learning Strategies,148,3.32,"Healthcare Representative, Human Resources, Manager, Manufacturing Director, Research Director",HIGH
+Mathematics,85,3.31,"Manufacturing Director, Research Director",MEDIUM
+Science,21,4.12,Research Director,LOW
