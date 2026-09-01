@@ -8,7 +8,7 @@ from pathlib import Path
 # Project root: two levels up from this file (app/utils/config.py)
 ROOT = Path(__file__).resolve().parent.parent.parent
 
-DATA_DIR       = ROOT / "data"
+DATA_DIR       = ROOT / "Data"
 PROCESSED_DIR  = DATA_DIR / "processed"
 PREDICTIONS_DIR = DATA_DIR / "predictions"
 MODELS_DIR     = ROOT / "models"
